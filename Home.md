@@ -37,16 +37,24 @@ If you want to contribute to git-flow CJS edition there are some easy ways to
 help out.
 
 The most important and easiest way to contribute is by using the 
-software and [reporting](https://github.com/CJ-Systems/gitflow-cjs/issues) any issues you encounter or if you would like to see a 
-new feature suggest it here at [github](https://github.com/CJ-Systems/gitflow-cjs/issues).
+software and [reporting](https://github.com/CJ-Systems/gitflow-cjs/issues) any issues you encounter or if you would like to see a new feature suggest it here at [github](https://github.com/CJ-Systems/gitflow-cjs/issues).
 
 You can also help us out by coding bugfixes and/or new features.
 
-If you plan to code a large change, a new feature or just a major overhaul of 
-some existing code, it's best to discuss this before coding.
+If you plan to code a large change, a new feature or just a major overhaul of some existing code, it's best to open a [feature request](https://github.com/CJ-Systems/gitflow-cjs/issues) to discuss this before coding.
 
-### How to submit a Pull Request
-If you all ready have a fork of [gitflow-avh](https://github.com/petervanderdoes/gitflow-avh) when creating a new PR the base repo will need to be changed to CJ-Systems/gitflow-cjs.
+#### Quick Start
+
+Please fork and create a local clone of [gitflow-cjs](https://github.com/CJ-Systems/gitflow-cjs).
+Create a seperate issue branch based off develop.
+Commit all changes on your local issue branch.
+When ready to submit a pull request.
+* Update your local copy of develop
+* Rebase any changes onto your issue branch
+* Merge you issue branch into develop.
+* Push your changes and open a pull request to your develop branch
+
+In the pull request description you can use on of the keywords from [Linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) to automatically close the releated issue.
 
 ### Guidelines
 We have set up some simple guidelines and policies to keep things simple and 
