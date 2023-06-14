@@ -45,6 +45,9 @@ You can also help us out by coding bugfixes and/or new features.
 If you plan to code a large change, a new feature or just a major overhaul of 
 some existing code, it's best to discuss this before coding.
 
+### How to submit a Pull Request
+If you all ready have a fork of [gitflow-avh](https://github.com/petervanderdoes/gitflow-avh) when creating a new PR the base repo will need to be changed to CJ-Systems/gitflow-cjs.
+
 ### Guidelines
 We have set up some simple guidelines and policies to keep things simple and 
 streamlined.
