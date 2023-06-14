@@ -43,12 +43,14 @@ You can also help us out by coding bugfixes and/or new features.
 
 If you plan to code a large change, a new feature or just a major overhaul of some existing code, it's best to open a [feature request](https://github.com/CJ-Systems/gitflow-cjs/issues) to discuss this before coding.
 
-#### Quick Start
+### Quick Start
 
 Please fork and create a local clone of [gitflow-cjs](https://github.com/CJ-Systems/gitflow-cjs).
 Create a seperate issue branch based off develop.
 Commit all changes on your local issue branch.
 When ready to submit a pull request.
+
+### How to submit a pull request
 * Update your local copy of develop
 * Rebase any changes onto your issue branch
 * Merge you issue branch into develop.
