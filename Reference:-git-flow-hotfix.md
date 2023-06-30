@@ -64,6 +64,8 @@ use the given GPG-key for the digital signature (implies -s)
 -m,--message  
 use the given tag message
 
+**NOTE:** to enter a multi-line tag message the format needs to be "$(printf 'message text with \n as needed for formating')"
+
 -f,--messagefile  
 use the contents of the given file as tag message
 
