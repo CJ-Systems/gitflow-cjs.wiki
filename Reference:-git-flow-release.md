@@ -104,6 +104,73 @@ Fast forward master branch if possible
 
 ---
 
+### git flow release create - creates a release
+
+#### Description
+Start and Finish a release branch
+
+#### Synopsis
+git flow release create [-h] [-F] [-s] [-u] [-m | -f] [-p] [-k] [-n] [-b] [-S] \<version> [\<branch>]
+
+#### Options
+-h,--[no]help  
+show this help
+
+--showcommands  
+Show git commands while executing them
+
+-F,--[no]fetch  
+fetch from origin before performing finish
+
+-s,--[no]sign  
+sign the release tag cryptographically
+
+-u,--signingkey  
+use the given GPG-key for the digital signature (implies -s)
+
+-m,--message  
+use the given tag message
+
+**NOTE:** to enter a multi-line tag message the format needs to be "$(printf 'message text with \n as needed for formating')"
+
+-f,--messagefile  
+use the contents of the given file as a tag message
+
+-p,--[no]push  
+push the production and develop branch to origin after performing the finish.
+
+--[no]pushproduction
+push the production branch to origin after performing the finish.
+
+--[no]pushdevelop
+push the develop branch to origin after performing the finish.
+
+-k,--[no]keep  
+keep branch after performing finish
+
+--[no]keepremote  
+keep the remote branch
+
+--[no]keeplocal  
+keep the local branch
+
+-n,--[no]notag  
+don't tag this release
+
+-T,--tagname  
+Use given tag name
+
+-b,--[no]nobackmerge  
+don't back-merge master, or tag if applicable, in develop
+
+-S,--[no]squash  
+squash release during merge
+
+--ff-master  
+Fast forward master branch if possible
+
+---
+
 ### git flow release branch - Finish any given branch
 
 #### Description
