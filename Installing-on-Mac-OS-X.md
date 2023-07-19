@@ -5,9 +5,11 @@
 Easy as Homebrew itself is:
 
 ### Stable release
+    brew tap CJ-Systems/homebrew-gitflow-cjs
     brew install git-flow-cjs
 
 ### Development release
+    brew tap CJ-Systems/homebrew-gitflow-cjs
     brew install git-flow-cjs --HEAD
 
 ### Post installation setup
