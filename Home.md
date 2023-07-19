@@ -40,14 +40,13 @@ If you are resubmiting an open pull request see below. If submiting a new pull r
 
 * Please fork and clone a local copy of [gitflow-cjs](https://github.com/CJ-Systems/gitflow-cjs).
 * Create a seperate issue branch based off develop.
-* Commit commit you fix to the local branch.
-* Please update your local copy with the latest devlop branch of [gitflow-cjs](https://github.com/CJ-Systems/gitflow-cjs)
+* Commit you fix to the local branch.
+* Please update your local copy with the latest develop branch of [gitflow-cjs](https://github.com/CJ-Systems/gitflow-cjs)
 * Rebase develop onto your local branch.
 * Push your fix to your fork.
 * When ready to submit a pull request.
 
 ### How to submit a pull request
-When resubmitting an open pull request from [gitflow-avh](https://github.com/petervanderdoes/gitflow-avh) the base repository will need to be changed from petervanderdoes/gitflow-avh to CJ-Systems/gitflow-cjs.
 
 For any new PRs releated to gitflow-cjs you can use on of the keywords from [Linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) to automatically close the releated issue.
 
