@@ -5,10 +5,10 @@
 Easy as Homebrew itself is:
 
 ### Stable release
-    brew install git-flow-avh
+    brew install git-flow-cjs
 
 ### Development release
-    brew install git-flow-avh --HEAD
+    brew install git-flow-cjs --HEAD
 
 ### Post installation setup
 As per version 1.7.0 there is no need for any post installation setup.
