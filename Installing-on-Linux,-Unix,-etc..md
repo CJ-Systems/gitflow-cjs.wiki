@@ -11,6 +11,15 @@
 
 **NOTE:** There is a PPA with a more recent version of git-flow (the version 1.9.1) that you can use to install it on Ubuntu Precise (12.04), Trusty (14.04), Wily (15.10), Xenial (16.04). You may check the corresponding [Launchpad page](https://launchpad.net/~pdoes/+archive/ubuntu/gitflow-avh). However, instead of using that PPA and installing the software using `apt-get install`, you may use the manual installation to get the latest version.
 
+## Arch Linux (AUR)
+
+gitflow-cjs has been packaged and uploaded to the [AUR](https://aur.archlinux.org/packages/gitflow-cjs). You can install the lastest version using your favorite aur helper:
+```
+$ yay -S gitflow-cjs
+```
+```
+$ paru -S gitflow-cjs
+```
 ---
 ## Manual Installation
 Under *nix, the easiest way to install git-flow is using Rick Osborne's
